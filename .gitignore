@@ -1,0 +1,28 @@
+# Godot project settings
+export_presets/
+
+# Generated files
+*.import
+*.tscn
+*.tscn.lock
+
+# User data
+user://*
+
+# Save files
+*.save
+
+# Temporary files
+*.log
+
+# IDE specific
+*.swp
+*.swo
+*~
+
+# Local configuration
+.local/
+
+# APK build outputs
+export/
+android/
